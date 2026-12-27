@@ -1,0 +1,29 @@
+# Packages
+node_modules/
+
+# Map data: never commit real map data, see README
+data/
+
+# Images, fonts, audio and video
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ttf
+*.otf
+*.wav
+*.mp3
+*.mp4
+*.mov
+
+# Secrets and local files
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
