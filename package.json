@@ -1,0 +1,19 @@
+{
+  "name": "gta-map-comparison",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Three.js scene that compares open-world maps at the same scale",
+  "scripts": {
+    "demo": "node tools/make-demo-data.mjs",
+    "start": "http-server . -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.0.0",
+    "opentype.js": "1.3.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
